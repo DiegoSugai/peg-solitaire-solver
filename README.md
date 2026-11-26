@@ -35,7 +35,7 @@ gcc -O2 restaum.c -o restaum
 
 ## Result
 
-On the standard board, the solver finds a solution of **31 jumps (32 boards)** in about **0.6 s** (`-O2`). I counted roughly **7.7 million recursive calls** along the way. I also checked the output with a script: every step is a legal jump (two pegs removed, one placed) and the last board has a single peg in the center.
+On the standard board, the solver finds a solution of 31 jumps (32 boards) in about 0.6 s (-O2), with roughly 7.7 million recursive calls. The output was checked step by step: every step is a legal jump (two pegs removed, one placed) and the last board has a single peg in the center.
 
 Excerpt of `examples/restaum.out` (first and last step):
 
